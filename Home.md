@@ -1,17 +1,8 @@
 # 🏠 Wiki — Pruebas de Carga y Rendimiento
 
-**Proyecto**: Sistema de Registro - Registraduría  
-**Curso**: Testing y Validación de Software  
+**Proyecto**: Sistema de Registro - Registraduría   
 **Universidad**: Universidad de La Sabana  
 **Año**: 2026
-
----
-
-## 👥 Equipo
-
-| Nombre | Programa | Rol |
-|--------|----------|-----|
-| Equipo de Arquitectura | Ingeniería de Software | Performance Testing |
 
 ---
 
@@ -115,16 +106,6 @@ TYVS-Taller_Pruebas_de_carga/
 │   └── ci/                  # GitHub Actions
 ├── registraduria/           # Aplicación Spring Boot
 │   └── src/main/java/...
-├── wiki/                    # Documentación Wiki
-│   ├── Home.md
-│   ├── 01-Tipos-de-Pruebas.md
-│   ├── 02-Modelos-de-Carga.md
-│   ├── 03-Plan-de-Pruebas.md
-│   ├── 04-Ejecucion.md
-│   ├── 05-Resultados.md
-│   ├── 06-Conclusiones.md
-│   ├── 07-Mejoras.md
-│   └── 08-Reflexion.md
 └── defectos.md             # Registro de defectos
 ```
 
@@ -137,6 +118,3 @@ TYVS-Taller_Pruebas_de_carga/
 - ✅ Sección C (Wiki): Completada
 - ⏳ Sección D (CI/CD): Pendiente
 
----
-
-**Última actualización**: 2 de mayo de 2026
